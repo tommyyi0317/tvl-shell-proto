@@ -1,0 +1,1 @@
+import{H as e,K as t,W as n,at as r,dt as i}from"./DPkI1n9A.js";var a=t(`<p role="note" class="svelte-1yuahyk"> </p>`);function o(t,o){var s=a(),c=i(s,!0);r(()=>e(c,o.text)),n(t,s)}export{o as t};

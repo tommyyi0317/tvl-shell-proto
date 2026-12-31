@@ -1,0 +1,1 @@
+var e=`offline-miss`;function t(e,t){return e&&t>18e5}export{t as n,e as t};
