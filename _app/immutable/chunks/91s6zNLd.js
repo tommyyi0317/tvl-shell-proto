@@ -1,0 +1,1 @@
+import{L as e,V as t,at as n,et as r,w as i,z as a}from"./D1_jFj8N.js";var o=t(`<span> </span>`);function s(t,s){var c=o();let l;var u=n(c,!0);r(()=>{l=i(c,1,`rank-dot svelte-7v2s5x`,null,l,{top:s.rank<=3}),e(u,s.rank)}),a(t,c)}export{s as t};

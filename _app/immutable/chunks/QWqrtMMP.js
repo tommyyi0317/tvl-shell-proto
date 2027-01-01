@@ -1,0 +1,1 @@
+import{L as e,V as t,at as n,et as r,z as i}from"./D1_jFj8N.js";var a=t(`<p role="note" class="svelte-1yuahyk"> </p>`);function o(t,o){var s=a(),c=n(s,!0);r(()=>e(c,o.text)),i(t,s)}export{o as t};
